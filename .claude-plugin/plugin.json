@@ -6,6 +6,7 @@
     "./skills/engineering/scrutinize",
     "./skills/engineering/qwen-agent",
     "./skills/productivity/management-talk",
-    "./skills/productivity/qwenchance"
+    "./skills/productivity/qwenchance",
+    "./skills/misc/world-cup-analyst"
   ]
 }
