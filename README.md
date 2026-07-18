@@ -53,4 +53,4 @@ List every `SKILL.md` in the repo:
 
 ### Misc
 
-_(none yet)_
+- **[world-cup-analyst](./skills/misc/world-cup-analyst/SKILL.md)** — Read a SBOBET-style Asian-handicap / over-under screen for a World Cup 2026 fixture, build an independent probability estimate, and flag value only where it clears the book's margin. Honest about the math: betting is high-variance gambling, not investment, and "no clear edge — pass" is the common correct answer.
